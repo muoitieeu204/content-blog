@@ -5,45 +5,45 @@ export const analyticsConfig: AnalyticsConfig = {
 	googleAnalyticsId: "",
 	// Microsoft Clarity ID
 	microsoftClarityId: "",
-	// Umami 统计配置
+	// Umami analytics configuration
 	umamiAnalytics: {
 		// Umami Website ID
 		websiteId: "",
-		// Umami JS地址，支持使用自建
+		// Umami script URL (supports self-hosted instances)
 		scriptUrl: "https://cloud.umami.is/script.js",
-		// Umami 会话回放脚本地址，支持使用自建
+		// Umami session replay script URL (supports self-hosted instances)
 		replaysScriptUrl: "https://cloud.umami.is/recorder.js",
-		// 是否追踪出站链接
+		// Track outbound link clicks
 		trackOutboundLinks: true,
-		// 是否收集浏览器性能指标
+		// Collect browser Web Vitals performance metrics
 		collectWebVitals: false,
-		// 会话回放配置
+		// Session replay configuration
 		replays: {
-			// 是否启用会话回放
+			// Enable session replay
 			enabled: false,
-			// 录制会话采样率，范围 0-1，例如 0.15 表示记录 15% 的会话
+			// Session sampling rate, 0-1 (e.g. 0.15 records 15% of sessions)
 			sampleRate: 0.15,
-			// 隐私遮罩级别："moderate" 会遮罩所有输入框；"strict" 额外遮罩页面全部文本
+			// Privacy mask level: "moderate" masks all inputs; "strict" also masks all page text
 			maskLevel: "moderate",
-			// 单次录制最大时长（毫秒）
+			// Max duration per recording (ms)
 			maxDuration: 300000,
-			// 需要排除录制的元素 CSS 选择器，例如 ".sensitive-widget"
+			// CSS selector for elements to exclude from recording, e.g. ".sensitive-widget"
 			blockSelector: "",
 		},
 	},
-	// 51la 统计配置
+	// 51la analytics configuration
 	la51Analytics: {
-		// 51la 统计 ID
+		// 51la ID
 		Id: "",
-		// 自定义 SDK JS 地址，防止 DNS 污染，留空使用默认地址
+		// Custom SDK JS URL (leave empty for default)
 		sdkUrl: "",
-		// 多个统计 ID 的数据分离标识，留空则使用 Id
+		// Data separation key for multiple IDs (leave empty to use Id)
 		ck: "",
-		// 是否开启事件分析功能
+		// Enable automatic event tracking
 		autoTrack: false,
-		//  Hash路由模式, 项目使用History API路由, 所以不必开启默认false
+		// Hash routing mode (project uses History API, keep false)
 		hashMode: false,
-		// 是否开启网站录屏功能
+		// Enable screen recording
 		screenRecord: true,
 	},
 };

@@ -1,55 +1,51 @@
 import type { SakuraConfig } from "../types/effectsConfig";
 
-// 特效配置 - 集中管理所有动画特效
+// Effects configuration
 
 export const sakuraConfig: SakuraConfig = {
-	// 是否启用樱花特效
+	// Enable falling sakura petals effect
 	enable: false,
 
-	// 樱花数量
+	// Number of petals
 	sakuraNum: 21,
 
-	// 樱花越界限制次数，-1为无限循环
+	// Loop limit (-1 for infinite)
 	limitTimes: -1,
 
-	// 樱花尺寸
+	// Petal size multiplier
 	size: {
-		// 樱花最小尺寸倍数
+		// Minimum size multiplier
 		min: 0.5,
-		// 樱花最大尺寸倍数
+		// Maximum size multiplier
 		max: 1.1,
 	},
 
-	// 樱花不透明度
+	// Petal opacity
 	opacity: {
-		// 樱花最小不透明度
+		// Minimum opacity
 		min: 0.3,
-		// 樱花最大不透明度
+		// Maximum opacity
 		max: 0.9,
 	},
 
-	// 樱花移动速度
+	// Petal movement speed
 	speed: {
-		// 水平移动
+		// Horizontal speed
 		horizontal: {
-			// 水平移动速度最小值
 			min: -1.7,
-			// 水平移动速度最大值
 			max: -1.2,
 		},
-		// 垂直移动
+		// Vertical speed
 		vertical: {
-			// 垂直移动速度最小值
 			min: 1.5,
-			// 垂直移动速度最大值
 			max: 2.2,
 		},
-		// 旋转速度
+		// Rotation speed
 		rotation: 0.03,
-		// 消失速度，不应大于最小不透明度
+		// Fade-out speed (should not exceed minimum opacity)
 		fadeSpeed: 0.03,
 	},
 
-	// 层级，确保樱花在合适的层级显示
+	// z-index layer
 	zIndex: 100,
 };

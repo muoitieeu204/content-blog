@@ -1,37 +1,36 @@
 import type { PlantUMLConfig } from "../types/plantumlConfig";
 
 /**
- * PlantUML 图表渲染配置
+ * PlantUML diagram rendering configuration
  *
- * 用于控制 markdown 文章中 `plantuml` 代码块到 PlantUML 服务器 SVG 图片的
- * 构建时编码与客户端渲染行为。支持明暗双主题与自建 PlantUML 服务器。
+ * Controls build-time encoding and client-side rendering of `plantuml` code blocks.
+ * Supports light/dark themes and self-hosted PlantUML servers.
  *
- * @see https://plantuml.com/zh/theme
- * @see https://plantuml.com/zh/server
+ * @see https://plantuml.com/theme
+ * @see https://plantuml.com/server
  */
 export const plantumlConfig: PlantUMLConfig = {
 	/**
-	 * 是否启用 PlantUML 渲染能力。
-	 * 关闭时 `plantuml` 代码块退化为普通代码高亮，由 Expressive Code 处理。
+	 * Enable PlantUML rendering.
+	 * When false, `plantuml` code blocks fall back to standard Expressive Code highlighting.
 	 */
 	enable: true,
 
 	/**
-	 * PlantUML 服务器地址（不含尾部斜杠也可，会自动归一化）。
-	 * 默认使用官方公共服务器；敏感内容请部署自建服务器（例如
-	 * `plantuml/plantuml-server` Docker 镜像），并把此字段替换为自建地址。
+	 * PlantUML server URL (trailing slash optional).
+	 * Uses the public server by default; deploy a self-hosted server for sensitive diagrams.
 	 */
 	server: "https://www.plantuml.com/plantuml",
 
 	/**
-	 * 亮色模式下注入到 PlantUML 源码的主题名（对应 `!theme <name>`）。
-	 * 留空字符串表示不注入任何主题，使用 PlantUML 默认外观。
+	 * Theme injected into PlantUML source in light mode (`!theme <name>`).
+	 * Leave empty for the default PlantUML appearance.
 	 */
 	lightTheme: "",
 
 	/**
-	 * 暗色模式下注入到 PlantUML 源码的主题名（对应 `!theme <name>`）。
-	 * 留空字符串表示不注入主题；默认使用内置的 `cyborg` 暗色主题。
+	 * Theme injected into PlantUML source in dark mode (`!theme <name>`).
+	 * Leave empty for no theme; defaults to `cyborg`.
 	 */
 	darkTheme: "cyborg",
 };

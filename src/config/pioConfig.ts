@@ -1,45 +1,45 @@
 import type { Live2DWidgetConfig, SpineModelConfig } from "../types/pioConfig";
 
-// Spine 看板娘配置
+// Spine mascot configuration
 export const spineModelConfig: SpineModelConfig = {
-	// Spine 看板娘开关
+	// Enable Spine mascot
 	enable: false,
 
-	// Spine模型配置
+	// Spine model settings
 	model: {
-		// Spine模型文件路径
+		// Spine model file path
 		path: "/pio/models/spine/firefly/1310.json",
-		// 模型缩放比例
+		// Model scale
 		scale: 1.0,
-		// X轴偏移
+		// X offset
 		x: 0,
-		// Y轴偏移
+		// Y offset
 		y: 0,
 	},
 
-	// 位置配置
+	// Position settings
 	position: {
-		// 显示位置 bottom-left，bottom-right，top-left，top-right，注意：在右下角可能会挡住返回顶部按钮
+		// Corner: bottom-left, bottom-right, top-left, top-right (bottom-right may overlap back-to-top button)
 		corner: "bottom-left",
-		// 距离边缘0px
+		// Horizontal offset (px)
 		offsetX: 0,
-		// 距离下边缘0px
+		// Vertical offset (px)
 		offsetY: 0,
 	},
 
-	// 尺寸配置
+	// Container size
 	size: {
-		// 容器宽度
+		// Width (px)
 		width: 135,
-		// 容器高度
+		// Height (px)
 		height: 165,
 	},
 
-	// 交互配置
+	// Interaction settings
 	interactive: {
-		// 交互功能开关
+		// Enable click interaction
 		enabled: true,
-		// 点击时随机播放的动画列表
+		// Random animations played on click
 		clickAnimations: [
 			"emoji_0",
 			"emoji_1",
@@ -48,60 +48,58 @@ export const spineModelConfig: SpineModelConfig = {
 			"emoji_4",
 			"emoji_5",
 		],
-		// 点击时随机显示的文字消息
+		// Random messages shown on click
 		clickMessages: [
-			"你好呀！我是流萤~",
-			"今天也要加油哦！✨",
-			"想要一起去看星空吗？🌟",
-			"记得要好好休息呢~",
-			"有什么想对我说的吗？💫",
-			"让我们一起探索未知的世界吧！🚀",
-			"每一颗星星都有自己的故事~⭐",
-			"希望能带给你温暖和快乐！💖",
+			"Hi there! ✨",
+			"Have a great day! 🌟",
+			"Remember to take a break~",
+			"Got anything on your mind? 💫",
+			"Let's explore something new! 🚀",
+			"Hope this site brings you something useful! 💖",
 		],
-		// 文字显示时间（毫秒）
+		// Message display duration (ms)
 		messageDisplayTime: 3000,
-		// 待机动画列表
+		// Idle animations list
 		idleAnimations: ["idle", "emoji_0", "emoji_1", "emoji_3", "emoji_4"],
-		// 待机动画切换间隔（毫秒）
+		// Idle animation switch interval (ms)
 		idleInterval: 8000,
 	},
 
-	// 响应式配置
+	// Responsive settings
 	responsive: {
-		// 在移动端隐藏
+		// Hide on mobile
 		hideOnMobile: true,
-		// 移动端断点
+		// Mobile breakpoint (px)
 		mobileBreakpoint: 768,
 	},
 
-	// 层级
-	zIndex: 1000, // 层级
+	// z-index layer
+	zIndex: 1000,
 
-	// 透明度
+	// Opacity
 	opacity: 1.0,
 };
 
-// Live2D 看板娘配置 (使用 l2d-widget 库，文档：https://l2d-widget.hacxy.cn)
+// Live2D mascot configuration (uses l2d-widget: https://l2d-widget.hacxy.cn)
 export const live2dWidgetConfig: Live2DWidgetConfig = {
-	// Live2D 看板娘开关
+	// Enable Live2D mascot
 	enable: false,
-	// 模型配置，支持单个模型或数组（多模型切换）
+	// Model list (supports single or multiple models)
 	model: [
 		{
-			// Live2D模型本地文件路径
+			// Local Live2D model path
 			path: "/pio/models/live2d/snow_miku/model.json",
-			// 动作声音音量 范围0~1，默认 0（静音）
+			// Audio volume (0-1, 0 = muted)
 			volume: 0,
-			// 模型缩放比例
+			// Model scale
 			scale: 1,
-			// X轴偏移，范围 -2~2，正值向右
+			// X offset (-2 to 2, positive = right)
 			x: 0,
-			// Y轴偏移，范围 -2~2，正值向上
+			// Y offset (-2 to 2, positive = up)
 			y: 0,
 		},
 		{
-			// 外部直连模型
+			// Remote model URL
 			path: "https://model.hacxy.cn/cat-black/model.json",
 			volume: 0,
 			scale: 1,
@@ -109,38 +107,38 @@ export const live2dWidgetConfig: Live2DWidgetConfig = {
 			y: 0,
 		},
 	],
-	// 显示位置：bottom-left 或 bottom-right
+	// Position: bottom-left or bottom-right
 	position: "bottom-left" as const,
-	// 画布尺寸（px）
+	// Canvas size (px)
 	size: { width: 200, height: 200 },
-	// 主题色，用于菜单、状态条等 UI 元素的背景色，默认 'rgba(96,165,250,0.9)'
+	// Primary color for menu and status bar
 	primaryColor: "var(--l2d-msg-bg)",
-	// 入场/退场动画时长（ms）
+	// Transition duration (ms)
 	transitionDuration: 1500,
-	// 入场/退场动画类型
+	// Transition type
 	transitionType: "slide" as const,
-	// 菜单配置
+	// Menu configuration
 	menus: {
-		// 完全替换默认菜单项
+		// Custom menu items
 		items: [
 			{
 				icon: "mdi:home",
-				label: "返回主页",
+				label: "Home",
 				action: "home",
 			},
 			{
 				icon: "mdi:arrow-up",
-				label: "返回顶部",
+				label: "Back to Top",
 				action: "scrollToTop",
 			},
 			{
 				icon: "mdi:bed",
-				label: "休眠",
+				label: "Sleep",
 				action: "sleep",
 			},
 			{
 				icon: "mdi:swap-horizontal",
-				label: "切换模型",
+				label: "Switch Model",
 				action: "switchModel",
 			},
 			{
@@ -149,37 +147,36 @@ export const live2dWidgetConfig: Live2DWidgetConfig = {
 				action: "github",
 			},
 		],
-		// 菜单对齐方式
+		// Menu alignment
 		align: "right" as const,
 	},
-	// 提示气泡配置
+	// Tooltip bubble configuration
 	tips: {
-		// 气泡开关
+		// Enable tooltip bubbles
 		enable: true,
-		// 初始欢迎消息
-		welcomeMessage: ["你好呀！", "欢迎来到我的世界！"],
-		// 循环提示内容
+		// Initial welcome messages
+		welcomeMessage: ["Hi there!", "Welcome to my site!"],
+		// Rotating tip messages
 		messages: [
-			"有什么需要帮助的吗？",
-			"今天天气真不错呢！",
-			"要不要一起玩游戏？",
-			"记得按时休息哦！",
+			"Need any help?",
+			"Nice weather today!",
+			"Remember to take a break!",
 		],
-		// 文字显示时间（ms）
+		// Display duration (ms)
 		duration: 3000,
-		// 提示气泡切换间隔（ms）
+		// Rotation interval (ms)
 		interval: 6000,
-		// 位置偏移量（px），基于默认位置（模型正上方居中）进行微调
+		// Position offset (px, relative to top-center of model)
 		offset: {
-			x: 0, // 正值右移，负值左移
-			y: 0, // 正值下移，负值上移
+			x: 0, // Positive = right, negative = left
+			y: 0, // Positive = down, negative = up
 		},
 	},
-	// 响应式配置
+	// Responsive settings
 	responsive: {
-		// 在移动端隐藏
+		// Hide on mobile
 		hideOnMobile: true,
-		// 移动端断点
+		// Mobile breakpoint (px)
 		mobileBreakpoint: 768,
 	},
 };
