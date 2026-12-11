@@ -11,7 +11,7 @@ export const profileConfig: ProfileConfig = {
 	name: "Phạm Văn Học",
 
 	// Short bio
-	bio: "Professional chill-life enjoyer   ╰(*°▽°*)╯",
+	bio: "Certificate low-cortisol ╰(*°▽°*)╯",
 
 	// Social links
 	// Pre-installed icon sets: fa7-brands, fa7-regular, fa7-solid, material-symbols, simple-icons

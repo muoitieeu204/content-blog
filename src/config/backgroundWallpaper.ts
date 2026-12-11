@@ -2,9 +2,9 @@ import type { BackgroundWallpaperConfig } from "@/types/backgroundWallpaper";
 
 export const backgroundWallpaper: BackgroundWallpaperConfig = {
 	// Wallpaper mode: "banner" | "fullscreen" | "overlay" | "none"
-	mode: "banner",
+	mode: "overlay",
 	// Enable background video player button in the navbar
-	playerEnable: true,
+	playerEnable: false,
 	/**
 	 * Background image configuration
 	 * Supports 3 path formats:
@@ -17,12 +17,12 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 	src: {
 		// Desktop background image(s)
 		desktop: [
-			"assets/images/DesktopWallpaper/d1.avif",
-			"assets/images/DesktopWallpaper/d2.avif",
-			"assets/images/DesktopWallpaper/d3.avif",
-			"assets/images/DesktopWallpaper/d4.avif",
-			"assets/images/DesktopWallpaper/d5.avif",
-			"assets/images/DesktopWallpaper/d6.avif",
+			"assets/images/DesktopWallpaper/wallhaven-xew6xd.png",
+			"assets/images/DesktopWallpaper/2026_10_05_19_23_58_IMG_0374.jpg",
+			"assets/images/DesktopWallpaper/wallhaven-mlr3x1.png",
+			"assets/images/DesktopWallpaper/2026_10_02_19_34_36_IMG_0334_EDIT.jpg",
+			"assets/images/DesktopWallpaper/wallhaven-3qgq66.jpg",
+			"assets/images/DesktopWallpaper/2026_08_02_16_46_27_IMG_0173.jpg",
 		],
 		// Mobile background image(s)
 		mobile: [

@@ -27,10 +27,10 @@ const pages = resolvePageToggles({
 
 export const siteConfig: SiteConfig = {
 	// Site title
-	title: "My Blog",
+	title: "MuoiTieeu's Blog",
 
 	// Site subtitle
-	subtitle: "Personal Blog & About Me",
+	subtitle: "About me",
 
 	// Site URL (used for canonical links, sitemap, RSS)
 	site_url: "https://muoitieeu204.github.io",
@@ -50,7 +50,7 @@ export const siteConfig: SiteConfig = {
 	// Theme color
 	themeColor: {
 		// Default hue (0-360), e.g. red: 0, cyan: 200, blue: 250, pink: 345
-		hue: 205	,
+		hue: 205,
 		// Default color mode: "light" | "dark" | "system"
 		defaultMode: "system",
 	},
@@ -69,7 +69,7 @@ export const siteConfig: SiteConfig = {
 	// Favicon (include a PNG favicon if generateOgImages is enabled)
 	favicon: [
 		{
-			src: "/favicon/firefly-32.png",
+			src: "/favicon/monkey-32.png",
 		},
 	],
 
@@ -78,9 +78,9 @@ export const siteConfig: SiteConfig = {
 		// Navbar logo: "icon" | "image" | "url" (supports optional valueDark for dark mode)
 		logo: {
 			type: "image",
-			value: "assets/images/logo/firefly-light.png",
-			valueDark: "assets/images/logo/firefly-dark.png",
-			alt: "🍀",
+			value: "assets/images/logo/cinderella-dark.png",
+			valueDark: "assets/images/logo/cinderella-dark.png",
+			alt: "🙉",
 		},
 		// Navbar title
 		title: "My Blog",
