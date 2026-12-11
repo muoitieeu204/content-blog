@@ -63,8 +63,8 @@ if (process.env.NODE_ENV === "development") {
 
 const adapter = process.env.CF_WORKERS
 	? cloudflare({
-			prerenderEnvironment: "node",
-		})
+		prerenderEnvironment: "node",
+	})
 	: undefined;
 
 // https://astro.build/config
@@ -173,32 +173,32 @@ export default defineConfig({
 				// pluginLanguageLogo 配置 - 从expressiveCodeConfig读取设置
 				...(expressiveCodeConfig.pluginLanguageLogo?.enable === true
 					? [
-							pluginLanguageLogo({
-								color: expressiveCodeConfig.pluginLanguageLogo.color ?? "mono",
-								excludedLangs:
-									expressiveCodeConfig.pluginLanguageLogo.excludedLangs ?? [],
-							}),
-						]
+						pluginLanguageLogo({
+							color: expressiveCodeConfig.pluginLanguageLogo.color ?? "mono",
+							excludedLangs:
+								expressiveCodeConfig.pluginLanguageLogo.excludedLangs ?? [],
+						}),
+					]
 					: []),
 				pluginCollapsibleSections(),
 				pluginLineNumbers(),
 				// pluginCollapsible 配置 - 从expressiveCodeConfig读取设置，使用i18n文本
 				...(expressiveCodeConfig.pluginCollapsible?.enable === true
 					? [
-							pluginCollapsible({
-								lineThreshold:
-									expressiveCodeConfig.pluginCollapsible.lineThreshold || 15,
-								previewLines:
-									expressiveCodeConfig.pluginCollapsible.previewLines || 8,
-								defaultCollapsed:
-									expressiveCodeConfig.pluginCollapsible.defaultCollapsed ??
-									true,
-								expandButtonText: i18n(I18nKey.codeCollapsibleShowMore),
-								collapseButtonText: i18n(I18nKey.codeCollapsibleShowLess),
-								expandedAnnouncement: i18n(I18nKey.codeCollapsibleExpanded),
-								collapsedAnnouncement: i18n(I18nKey.codeCollapsibleCollapsed),
-							}),
-						]
+						pluginCollapsible({
+							lineThreshold:
+								expressiveCodeConfig.pluginCollapsible.lineThreshold || 15,
+							previewLines:
+								expressiveCodeConfig.pluginCollapsible.previewLines || 8,
+							defaultCollapsed:
+								expressiveCodeConfig.pluginCollapsible.defaultCollapsed ??
+								true,
+							expandButtonText: i18n(I18nKey.codeCollapsibleShowMore),
+							collapseButtonText: i18n(I18nKey.codeCollapsibleShowLess),
+							expandedAnnouncement: i18n(I18nKey.codeCollapsibleExpanded),
+							collapsedAnnouncement: i18n(I18nKey.codeCollapsibleCollapsed),
+						}),
+					]
 					: []),
 			],
 			defaultProps: {
@@ -291,7 +291,7 @@ export default defineConfig({
 				remarkPackageManagers,
 				remarkCodeGroup,
 				...(siteConfig.post.rehypeCallouts.enablePythonMarkdownAdmonitions !==
-				false
+					false
 					? [remarkAdmonitionToBlockquoteCallout]
 					: []),
 				remarkMath,
